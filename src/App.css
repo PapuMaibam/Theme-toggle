@@ -1,0 +1,78 @@
+/* Base container */
+.container {
+  min-height: 200px;
+  padding: 30px;
+  text-align: center;
+  border-radius: 14px;
+  transition: all 0.4s ease;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Light Tech Theme */
+.container.light {
+  background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+  color: #0f172a;
+}
+
+/* Dark Tech Theme */
+.container.dark {
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #e5e7eb;
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.25);
+}
+
+/* Heading */
+h2 {
+  font-size: 24px;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+/* Button base */
+button {
+  padding: 12px 26px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Light theme button */
+.container.light button {
+  background: linear-gradient(135deg, #0ea5e9, #38bdf8);
+  color: #ffffff;
+  box-shadow: 0 0 15px rgba(14, 165, 233, 0.5);
+}
+
+/* Dark theme button */
+.container.dark button {
+  background: linear-gradient(135deg, #22d3ee, #3b82f6);
+  color: #020617;
+  box-shadow: 0 0 18px rgba(34, 211, 238, 0.6);
+}
+
+/* Hover effects */
+button:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.9);
+}
+
+/* Glow pulse animation (dark mode) */
+.container.dark {
+  animation: glowPulse 3s infinite alternate;
+}
+
+@keyframes glowPulse {
+  from {
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.2);
+  }
+  to {
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.6);
+  }
+}
